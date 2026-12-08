@@ -12,3 +12,15 @@ a:hover{opacity:.8}
   #clients > * { width: 100% !important; }
   #feed { grid-template-columns: repeat(4, 1fr) !important; gap: 16px !important; }
 }
+
+/* Client logos and feed tiles grow a little on hover */
+#clients img, #feed img { transition: transform .2s ease; }
+#feed a { display: block; position: relative; border-radius: 6px; }
+#feed a:hover { opacity: 1; z-index: 1; }
+#feed a:focus-visible { outline: 2px solid #d4ec53; outline-offset: 3px; }
+@media (hover: hover) {
+  #clients img:hover, #feed a:hover img { position: relative; z-index: 1; transform: scale(1.06); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #clients img, #feed img { transition: none; }
+}

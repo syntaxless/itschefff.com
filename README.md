@@ -19,3 +19,6 @@ Static site, no build step.
 
 ## Experience images
 Commented out in `index.html`. Search "Experience image" to restore them.
+
+## From The Feed
+Each tile in `index.html` links to its Dribbble post. For a new post: add it first, drop the oldest, keep 12.
