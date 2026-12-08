@@ -16,3 +16,6 @@ Static site, no build step.
 - Uncomment the page in `case-studies/sol-republic/index.html` and remove its redirect
 - In `index.html`, search "Phase two": restore the View Project buttons and the Case Studies heading
 - Only the Sol Republic button has a page; Ultimate Gaming and Effortless Office still need theirs
+
+## Experience images
+Commented out in `index.html`. Search "Experience image" to restore them.
