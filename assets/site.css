@@ -1,0 +1,7 @@
+body{margin:0;background:#141414}
+a{color:#d4ec53}
+a:hover{opacity:.8}
+[hidden]{display:none!important}
+.wait{opacity:0}
+.enter{animation:enter .95s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes enter{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:none}}
