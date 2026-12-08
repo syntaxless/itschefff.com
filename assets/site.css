@@ -1,5 +1,5 @@
 body{margin:0;background:#141414}
-a{color:#d4ec53}
+a{color:#ffffff}
 a:hover{opacity:.8}
 [hidden]{display:none!important}
 .wait{opacity:0}
@@ -17,10 +17,15 @@ a:hover{opacity:.8}
 #clients img, #feed img { transition: transform .2s ease; }
 #feed a { display: block; position: relative; border-radius: 6px; }
 #feed a:hover { opacity: 1; z-index: 1; }
-#feed a:focus-visible { outline: 2px solid #d4ec53; outline-offset: 3px; }
+#feed a:focus-visible { outline: 2px solid #c1272d; outline-offset: 3px; }
 @media (hover: hover) {
   #clients img:hover, #feed a:hover img { position: relative; z-index: 1; transform: scale(1.06); }
 }
 @media (prefers-reduced-motion: reduce) {
   #clients img, #feed img { transition: none; }
 }
+
+/* The shoe slowly bobs */
+.bob { animation: bob 2.6s ease-in-out infinite alternate; }
+@keyframes bob { from { transform: translateY(6px); } to { transform: translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { .bob { animation: none; } }

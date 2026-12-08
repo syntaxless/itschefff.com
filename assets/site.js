@@ -12,8 +12,8 @@ const paint = () => {
     step.querySelector('[data-fill]').style.height = (p * 100) + '%';
     const dot = step.querySelector('[data-dot]');
     const lit = line > r.top + 12;
-    dot.style.background = lit ? '#d4ec53' : '#141414';
-    dot.style.borderColor = lit ? '#d4ec53' : '#5a5a5a';
+    dot.style.background = lit ? '#c1272d' : '#141414';
+    dot.style.borderColor = lit ? '#c1272d' : '#5a5a5a';
   });
 };
 window.addEventListener('scroll', paint, { passive: true });
