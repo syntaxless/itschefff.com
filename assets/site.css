@@ -5,3 +5,10 @@ a:hover{opacity:.8}
 .wait{opacity:0}
 .enter{animation:enter .95s cubic-bezier(.2,.8,.2,1) backwards}
 @keyframes enter{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:none}}
+
+/* Desktop: client logos and the feed in three larger rows */
+@media (min-width: 800px) {
+  #clients { display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 16px !important; }
+  #clients > * { width: 100% !important; }
+  #feed { grid-template-columns: repeat(4, 1fr) !important; gap: 16px !important; }
+}
