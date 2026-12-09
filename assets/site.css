@@ -25,58 +25,42 @@ a:hover{opacity:.8}
   #clients img, #feed img { transition: none; }
 }
 
-/* The shoe bobbles: springs past each end, then settles. Moves and tilts only, never stretches. */
-.bob { animation: bob 3s linear infinite; }
+/* The shoe rides a slow wave: rises, noses up, rolls over the top and dips. Never stretches. */
+.bob { animation: bob 6s linear infinite; }
 @keyframes bob {
-  0.00% { transform: translateY(8.0px) rotate(-0.12deg); }
-  2.08% { transform: translateY(5.1px) rotate(-2.37deg); }
-  4.17% { transform: translateY(-1.4px) rotate(-2.50deg); }
-  6.25% { transform: translateY(-8.0px) rotate(-2.50deg); }
-  8.33% { transform: translateY(-12.5px) rotate(-1.34deg); }
-  10.42% { transform: translateY(-14.0px) rotate(-0.02deg); }
-  12.50% { transform: translateY(-12.9px) rotate(0.87deg); }
-  14.58% { transform: translateY(-10.5px) rotate(1.17deg); }
-  16.67% { transform: translateY(-8.0px) rotate(0.98deg); }
-  18.75% { transform: translateY(-6.3px) rotate(0.51deg); }
-  20.83% { transform: translateY(-5.8px) rotate(0.02deg); }
-  22.92% { transform: translateY(-6.2px) rotate(-0.32deg); }
-  25.00% { transform: translateY(-7.0px) rotate(-0.44deg); }
-  27.08% { transform: translateY(-8.0px) rotate(-0.37deg); }
-  29.17% { transform: translateY(-8.6px) rotate(-0.19deg); }
-  31.25% { transform: translateY(-8.8px) rotate(-0.01deg); }
-  33.33% { transform: translateY(-8.7px) rotate(0.12deg); }
-  35.42% { transform: translateY(-8.4px) rotate(0.16deg); }
-  37.50% { transform: translateY(-8.0px) rotate(0.14deg); }
-  39.58% { transform: translateY(-7.8px) rotate(0.07deg); }
-  41.67% { transform: translateY(-7.7px) rotate(0.00deg); }
-  43.75% { transform: translateY(-7.7px) rotate(-0.04deg); }
-  45.83% { transform: translateY(-7.9px) rotate(-0.06deg); }
-  47.92% { transform: translateY(-8.0px) rotate(-0.05deg); }
-  50.00% { transform: translateY(-8.0px) rotate(0.12deg); }
-  52.08% { transform: translateY(-5.1px) rotate(2.37deg); }
-  54.17% { transform: translateY(1.4px) rotate(2.50deg); }
-  56.25% { transform: translateY(8.0px) rotate(2.50deg); }
-  58.33% { transform: translateY(12.5px) rotate(1.34deg); }
-  60.42% { transform: translateY(14.0px) rotate(0.02deg); }
-  62.50% { transform: translateY(12.9px) rotate(-0.87deg); }
-  64.58% { transform: translateY(10.5px) rotate(-1.17deg); }
-  66.67% { transform: translateY(8.0px) rotate(-0.98deg); }
-  68.75% { transform: translateY(6.3px) rotate(-0.51deg); }
-  70.83% { transform: translateY(5.8px) rotate(-0.02deg); }
-  72.92% { transform: translateY(6.2px) rotate(0.32deg); }
-  75.00% { transform: translateY(7.0px) rotate(0.44deg); }
-  77.08% { transform: translateY(8.0px) rotate(0.37deg); }
-  79.17% { transform: translateY(8.6px) rotate(0.19deg); }
-  81.25% { transform: translateY(8.8px) rotate(0.01deg); }
-  83.33% { transform: translateY(8.7px) rotate(-0.12deg); }
-  85.42% { transform: translateY(8.4px) rotate(-0.16deg); }
-  87.50% { transform: translateY(8.0px) rotate(-0.14deg); }
-  89.58% { transform: translateY(7.8px) rotate(-0.07deg); }
-  91.67% { transform: translateY(7.7px) rotate(-0.00deg); }
-  93.75% { transform: translateY(7.7px) rotate(0.04deg); }
-  95.83% { transform: translateY(7.9px) rotate(0.06deg); }
-  97.92% { transform: translateY(8.0px) rotate(0.05deg); }
-  100% { transform: translateY(8.0px) rotate(-0.12deg); }
+  0.00% { transform: translate(-6.0px, -0.0px) rotate(-3.01deg); }
+  3.12% { transform: translate(-5.9px, -2.5px) rotate(-3.16deg); }
+  6.25% { transform: translate(-5.5px, -5.0px) rotate(-3.20deg); }
+  9.38% { transform: translate(-5.0px, -7.2px) rotate(-3.11deg); }
+  12.50% { transform: translate(-4.2px, -9.2px) rotate(-2.90deg); }
+  15.62% { transform: translate(-3.3px, -10.8px) rotate(-2.58deg); }
+  18.75% { transform: translate(-2.3px, -12.0px) rotate(-2.16deg); }
+  21.88% { transform: translate(-1.2px, -12.8px) rotate(-1.66deg); }
+  25.00% { transform: translate(0.0px, -13.0px) rotate(-1.10deg); }
+  28.12% { transform: translate(1.2px, -12.8px) rotate(-0.49deg); }
+  31.25% { transform: translate(2.3px, -12.0px) rotate(0.14deg); }
+  34.38% { transform: translate(3.3px, -10.8px) rotate(0.76deg); }
+  37.50% { transform: translate(4.2px, -9.2px) rotate(1.35deg); }
+  40.62% { transform: translate(5.0px, -7.2px) rotate(1.89deg); }
+  43.75% { transform: translate(5.5px, -5.0px) rotate(2.36deg); }
+  46.88% { transform: translate(5.9px, -2.5px) rotate(2.73deg); }
+  50.00% { transform: translate(6.0px, -0.0px) rotate(3.01deg); }
+  53.12% { transform: translate(5.9px, 2.5px) rotate(3.16deg); }
+  56.25% { transform: translate(5.5px, 5.0px) rotate(3.20deg); }
+  59.38% { transform: translate(5.0px, 7.2px) rotate(3.11deg); }
+  62.50% { transform: translate(4.2px, 9.2px) rotate(2.90deg); }
+  65.62% { transform: translate(3.3px, 10.8px) rotate(2.58deg); }
+  68.75% { transform: translate(2.3px, 12.0px) rotate(2.16deg); }
+  71.88% { transform: translate(1.2px, 12.8px) rotate(1.66deg); }
+  75.00% { transform: translate(0.0px, 13.0px) rotate(1.10deg); }
+  78.12% { transform: translate(-1.2px, 12.8px) rotate(0.49deg); }
+  81.25% { transform: translate(-2.3px, 12.0px) rotate(-0.14deg); }
+  84.38% { transform: translate(-3.3px, 10.8px) rotate(-0.76deg); }
+  87.50% { transform: translate(-4.2px, 9.2px) rotate(-1.35deg); }
+  90.62% { transform: translate(-5.0px, 7.2px) rotate(-1.89deg); }
+  93.75% { transform: translate(-5.5px, 5.0px) rotate(-2.36deg); }
+  96.88% { transform: translate(-5.9px, 2.5px) rotate(-2.73deg); }
+  100.00% { transform: translate(-6.0px, 0.0px) rotate(-3.01deg); }
 }
 @media (prefers-reduced-motion: reduce) { .bob { animation: none; } }
 
