@@ -7,10 +7,10 @@ Static site, no build step.
 - `case-studies/sol-republic/`: case study, commented out until phase two
 - `assets/`: images, `site.css`, `site.js`
 
-## Before going live
-- Replace the dashed and gray placeholder boxes (`data-picture-slot`)
-- Remove the `noindex` line from each page
-- Add a `CNAME` file and point the domain here
+## Going live
+The `go-live` branch has the `CNAME` file and no `noindex` lines. Merge it into `main` on the day DNS switches (the CNAME makes the github.io preview URL redirect to itschefff.com).
+- DNS: apex A records to GitHub Pages (185.199.108.153, .109.153, .110.153, .111.153), `www` CNAME to syntaxless.github.io. Leave MX/TXT records alone so email keeps working.
+- Repo Settings, Pages: custom domain itschefff.com, then Enforce HTTPS once the certificate is ready
 
 ## Phase two: case studies
 - Uncomment the page in `case-studies/sol-republic/index.html` and remove its redirect
