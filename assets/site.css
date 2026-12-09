@@ -1,5 +1,5 @@
 body{margin:0;background:#141414}
-a{color:#ffffff}
+a{color:#f1f1f1}
 a:hover{opacity:.8}
 [hidden]{display:none!important}
 .wait{opacity:0}
@@ -95,9 +95,9 @@ a:hover{opacity:.8}
 /* Pill buttons grow a little; outlined ones also fill white */
 .pill { transition: transform .2s ease, background-color .2s, color .2s; }
 .pill:hover { opacity: 1; }
-.pill-line:focus-visible { background: #ffffff !important; color: #141414 !important; }
+.pill-line:focus-visible { background: #f1f1f1 !important; color: #141414 !important; }
 @media (hover: hover) {
   .pill:hover { transform: scale(1.06); }
-  .pill-line:hover { background: #ffffff !important; color: #141414 !important; }
+  .pill-line:hover { background: #f1f1f1 !important; color: #141414 !important; }
 }
 @media (prefers-reduced-motion: reduce) { .pill { transition: none; } }
