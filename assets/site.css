@@ -101,3 +101,6 @@ a:hover{opacity:.8}
   .pill-line:hover { background: #f1f1f1 !important; color: #141414 !important; }
 }
 @media (prefers-reduced-motion: reduce) { .pill { transition: none; } }
+
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline;opacity:1}
